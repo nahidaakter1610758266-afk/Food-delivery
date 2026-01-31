@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Food kini | Home</title>
+  <link rel="stylesheet" href="css card.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #f5f5f5;
+    }
+
+    header {
+      background: #ff4d4d;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      width: 60%;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .search {
+      text-align: center;
+      width: 59%;
+      padding: 20px;
+    }
+
+    .search input {
+      width: 60%;
+      padding: 10px;
+    }
+
+    .categories {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .categories button {
+      margin: 5px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    .section {
+      padding: 20px 30px;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      width: 20% padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .1);
+    }
+
+    .card img {
+      width: 10%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .price {
+      font-weight: bold;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+    }
+
+    .add {
+      background: #ffd633;
+      border: none;
+      padding: 8px;
+    }
+
+    .buy {
+      background: #ff4d4d;
+      color: #fff;
+      padding: 8px;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Food kini</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="order.html">Cart</a>
+    </nav>
+  </header>
+
+  <div class="search">
+    <input type="text" placeholder="Search for food or restaurant">
+  </div>
+
+  <div class="categories">
+    <button>Pizza</button>
+    <button>Burger</button>
+    <button>Biriyani</button>
+    <button>Dessert</button>
+    <button>Drinks</button>
+  </div>
+
+  <!-- PIZZA -->
+  <div class="section" id="menu">
+    <h2>Pizza</h2>
+    <div class="food-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3">
+        <h3>Margherita Pizza</h3>
+        <p>Classic cheese pizza</p>
+        <p class="price">৳250</p>
+        <div class="buttons">
+          <button class="add">Add to Cart</button>
+          <a href="order.html" class="buy">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BURGER -->
+  <div class="section">
+    <h2>Burger</h2>
+    <div class="food-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+        <h3>Chicken Burger</h3>
+        <p>Juicy grilled chicken burger</p>
+        <p class="price">৳180</p>
+        <div class="buttons">
+          <button class="add">Add to Cart</button>
+          <a href="order.html" class="buy">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BIRIYANI -->
+  <div class="section">
+    <h2>Biriyani</h2>
+    <div class="food-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1631515242808-497c3fbd3972">
+        <h3>Chicken Biriyani</h3>
+        <p>Traditional spicy biriyani</p>
+        <p class="price">৳300</p>
+        <div class="buttons">
+          <button class="add">Add to Cart</button>
+          <a href="order.html" class="buy">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DESSERT (FIXED IMAGE) -->
+  <div class="section">
+    <h2>Dessert</h2>
+    <div class="food-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+        <h3>Chocolate Cake</h3>
+        <p>Soft & creamy chocolate cake</p>
+        <p class="price">৳150</p>
+        <div class="buttons">
+          <button class="add">Add to Cart</button>
+          <a href="order.html" class="buy">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DRINKS (FIXED IMAGE) -->
+  <div class="section">
+    <h2>Drinks</h2>
+    <div class="food-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e">
+        <h3>Cold Drink</h3>
+        <p>Refreshing soft drink</p>
+        <p class="price">৳50</p>
+        <div class="buttons">
+          <button class="add">Add to Cart</button>
+          <a href="order.html" class="buy">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Food kini. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
